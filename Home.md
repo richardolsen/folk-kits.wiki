@@ -6,7 +6,7 @@ This describes the design of the kit it does not imply the code yet works or wil
 
 **To create a blank mediacard**
 
-`wish $this mediaCard is blank`
+`wish $this is a blank mediaCard`
 
 This will create a **blank** mediacard with a QR code either projected on to it or printed on it.
 
