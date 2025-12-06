@@ -1,6 +1,6 @@
-Design Notes
+# Design Notes
 
-MediaCard Kit
+## MediaCard Kit
 
 **To create a blank mediacard**
 
