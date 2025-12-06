@@ -2,7 +2,7 @@
 
 This describes the design of the kit it does not imply the code yet works or will work this way.
 
-## MediaCard Kit (not yet working)
+## MediaCard Kit (concept only)
 
 **To create a blank mediacard**
 
