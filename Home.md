@@ -2,6 +2,12 @@
 
 This describes the design of the kit it does not imply the code yet works or will work this way.
 
+## Alpha Kit (concept only)
+
+Alpha kit (working name) is the kit that enables all other kits to be created. It enables kits to have pages, and pages to have collections of other stuff.
+
+
+
 ## MediaCard Kit (concept only)
 
 **To create a blank mediacard**
