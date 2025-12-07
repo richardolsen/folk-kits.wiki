@@ -25,6 +25,6 @@ Scanning this QR code will lead to a web page where media can be uploaded.
 
 When media is uploaded the mediaCard will no longer be blank, and will instead have a thumbnail of the media either printed or projected on it.
 
-`wish this is a mediaCard with mediaUrl https://127.0.0.35/dog.png`
+`wish $this is a mediaCard with mediaUrl https://127.0.0.35/dog.png`
 
 This will create a new mediaCard with media associated with it via url.
